@@ -1,0 +1,8 @@
+src/*.o
+students
+backups/
+bin/
+obj/
+*.exe
+*.layout
+*.depend
