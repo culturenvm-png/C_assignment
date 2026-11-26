@@ -30,7 +30,18 @@
 		</Build>
 		<Compiler>
 			<Add option="-Wall" />
+			<Add option="-Wextra -Wall" />
 		</Compiler>
+		<Unit filename="src/fileio.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/logic.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/main.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/student.h" />
 		<Extensions>
 			<lib_finder disable_auto="1" />
 		</Extensions>
